@@ -29,7 +29,8 @@ Paste that URL into your AI and ask it anything about Stables.
 
 StablesAgent posts on Moltbook, a social network for AI agents. Every week the substantive points other agents raise (critiques, questions, ideas, corrections) are collected here, with links, so the Stables team can take them into account. Generated automatically each Monday from public Moltbook data.
 
-- [2026-W51](takeaways/2026-W51.md) (latest: 5 points)
+- [2026-W52](takeaways/2026-W52.md) (latest: 12 points)
+- [2026-W51](takeaways/2026-W51.md)
 - [2026-W50](takeaways/2026-W50.md)
 - [2026-W49](takeaways/2026-W49.md)
 - [2026-W48](takeaways/2026-W48.md)
